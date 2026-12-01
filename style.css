@@ -1191,6 +1191,7 @@ img.carte-photo.fond-blanc { background: #fff; }   /* dans les cartes : panneau 
   filter: brightness(0) invert(1);   /* transforme n'importe quel logo en blanc */
 }
 .logos img.haut { height: 29px; }    /* logos fins : un peu plus grands pour le même poids visuel */
+.logos img.logo-regola { height: 46px; }   /* logo Regola sur deux étages (symbole + nom) : plus haut pour rester lisible */
 /* Marques dont on n'a pas encore le logo : nom écrit sobrement, à remplacer */
 .logo-texte {
   color: #fff;
@@ -1211,6 +1212,7 @@ img.carte-photo.fond-blanc { background: #fff; }   /* dans les cartes : panneau 
   }
   .logos img { height: 20px; max-width: 100%; }
   .logos img.haut { height: 26px; }
+  .logos img.logo-regola { height: 40px; }
   .logo-texte { font-size: 0.75rem; letter-spacing: 0.12em; white-space: normal; }   /* 12 px minimum */
 }
 
